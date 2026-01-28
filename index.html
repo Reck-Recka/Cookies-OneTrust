@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>David Pérez - Prueba de Cookies</title>
+    <meta name="description" content="Sitio de prueba para escaneo de cookies con OneTrust">
+</head>
+
+<body>
+    <!-- Cursor personalizado -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="logo-text">DP</div>
+        <nav class="nav">
+            <ul class="list_nav">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#sobre_mi" class="nav-link">Sobre mí</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main">
+        <!-- Sección Hero -->
+        <section class="hero" id="inicio">
+            <div class="hero-content">
+                <div class="hero-image-container">
+                    <div class="image-glow"></div>
+                    <div class="hero-image-placeholder">DP</div>
+                </div>
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="title-line">David</span>
+                        <span class="title-line">Pérez</span>
+                        <span class="title-line">Cookies OneTrust</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        <span class="subtitle-text">Informática y Ciberseguridad</span>
+                        <span class="subtitle-accent">Soluciones Digitales</span>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Sobre Mí -->
+        <section class="my" id="sobre_mi">
+            <div class="section-header">
+                <h2 class="section-title">Sobre mí</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        Soy Técnico en <span class="highlight">Sistemas microinformáticos y Redes</span>, actualmente cursando el Grado Superior de <span class="highlight">Administración de Sistemas Informáticos en Red (ASIR)</span>, junto con un <span class="highlight">Máster en Ciberseguridad</span> en <span class="highlight-accent">ThePower FP</span>.
+                    </p>
+                    <p>
+                        A lo largo de mi formación y experiencia profesional, he desarrollado un perfil técnico versátil, con sólidos conocimientos en lenguajes como <span class="highlight">HTML</span>, <span class="highlight">CSS</span>, <span class="highlight">JavaScript</span>, <span class="highlight">Python</span> y <span class="highlight">SQL</span>, además de una base firme en <span class="highlight">redes</span>, <span class="highlight">servidores</span> y <span class="highlight">administración de sistemas</span>.
+                    </p>
+                    <p>
+                        En mi día a día trabajo en <span class="highlight">SEAT</span>, donde participo en proyectos del área de Recursos Humanos, combinando herramientas como <span class="highlight">SAP</span>, <span class="highlight">Excel</span>, <span class="highlight">Power BI</span> y <span class="highlight">Power Platform</span> para desarrollar soluciones y automatizaciones internas.
+                    </p>
+                    <p>
+                        También me desenvuelvo con fluidez en entornos <span class="highlight">Linux</span>, <span class="highlight">Windows</span> y <span class="highlight">MacOS</span>. Utilizo herramientas de desarrollo como <span class="highlight">GitHub</span>, <span class="highlight">LaTeX</span> y <span class="highlight">Obsidian</span>. Tengo experiencia con scripting en <span class="highlight">Bash</span> y <span class="highlight">PowerShell</span>, así como conocimientos de entornos cloud, especialmente <span class="highlight">Azure</span>.
+                    </p>
+                    <p>
+                        Siempre estoy aprendiendo y explorando nuevas tecnologías que me permitan aportar valor, mejorar procesos y crecer como profesional dentro del mundo IT y la ciberseguridad.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="footer-content">
+            <h2>Sitio de Prueba - Cookies Test - OneTrust</h2>
+            <p>Este sitio web utiliza cookies para mejorar la experiencia del usuario.</p>
+            <h3 class="footer-signature">David Perez 2026</h3>
+            <h4>Todos los derechos reservados &copy;</h4>
+        </div>
+    </footer>
+
+    <!-- ==================== BANNER DE COOKIES PROFESIONAL ==================== -->
+    <div id="cookieBanner" class="cookie-banner">
+        <div class="cookie-banner-content">
+            <div class="cookie-text">
+                <h3>Usamos cookies</h3>
+                <p>Utilizamos cookies propias y de terceros para mejorar nuestros servicios, analizar el tráfico y mostrar publicidad personalizada. Puedes aceptar todas las cookies, rechazarlas o personalizarlas.</p>
+            </div>
+            <div class="cookie-buttons">
+                <button id="acceptAll" class="btn-accept">Aceptar todas</button>
+                <button id="rejectAll" class="btn-reject">Rechazar todas</button>
+                <button id="customize" class="btn-customize">Personalizar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== MODAL DE PERSONALIZACIÓN ==================== -->
+    <div id="cookieModal" class="cookie-modal">
+        <div class="cookie-modal-content">
+            <div class="cookie-modal-header">
+                <h2>Configuración de Cookies</h2>
+                <button id="closeModal" class="close-modal">&times;</button>
+            </div>
+            
+            <div class="cookie-modal-body">
+                <div class="cookie-category">
+                    <div class="category-header">
+                        <div class="category-info">
+                            <h4>🔒 Cookies Estrictamente Necesarias</h4>
+                            <p>Necesarias para el funcionamiento básico del sitio</p>
+                        </div>
+                        <label class="switch disabled">
+                            <input type="checkbox" checked disabled>
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                    <div class="category-details">
+                        <small>PHPSESSID, sessionID, cookieConsent, CSRF-TOKEN</small>
+                    </div>
+                </div>
+
+                <div class="cookie-category">
+                    <div class="category-header">
+                        <div class="category-info">
+                            <h4>⚙️ Cookies Funcionales</h4>
+                            <p>Mejoran la experiencia recordando tus preferencias</p>
+                        </div>
+                        <label class="switch">
+                            <input type="checkbox" id="functionalCookies" checked>
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                    <div class="category-details">
+                        <small>lang, language, currency, theme, region</small>
+                    </div>
+                </div>
+
+                <div class="cookie-category">
+                    <div class="category-header">
+                        <div class="category-info">
+                            <h4>📊 Cookies Analíticas</h4>
+                            <p>Nos ayudan a entender cómo usas el sitio</p>
+                        </div>
+                        <label class="switch">
+                            <input type="checkbox" id="analyticsCookies" checked>
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                    <div class="category-details">
+                        <small>Google Analytics, Hotjar, Facebook Pixel</small>
+                    </div>
+                </div>
+
+                <div class="cookie-category">
+                    <div class="category-header">
+                        <div class="category-info">
+                            <h4>📢 Cookies de Marketing</h4>
+                            <p>Publicidad personalizada y seguimiento de campañas</p>
+                        </div>
+                        <label class="switch">
+                            <input type="checkbox" id="marketingCookies">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                    <div class="category-details">
+                        <small>Google Ads, Facebook Ads, LinkedIn, Twitter</small>
+                    </div>
+                </div>
+
+                <div class="cookie-category">
+                    <div class="category-header">
+                        <div class="category-info">
+                            <h4>🌐 Cookies de Redes Sociales</h4>
+                            <p>Integración con redes sociales y seguimiento</p>
+                        </div>
+                        <label class="switch">
+                            <input type="checkbox" id="socialCookies">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                    <div class="category-details">
+                        <small>LinkedIn Insight Tag, Twitter Pixel</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cookie-modal-footer">
+                <button id="savePreferences" class="btn-save">Guardar preferencias</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
